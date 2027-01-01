@@ -1,0 +1,51 @@
+# ==========================================
+# TRIPINAJA - Git Ignore Configuration
+# ==========================================
+
+# Java and Maven build output
+target/
+*.class
+
+# Node.js and Vaadin dependencies
+node_modules/
+
+# IDE configuration
+.idea/
+.vscode/
+*.iml
+nbproject/private/
+
+# Environment and local configuration
+.env
+.env.*
+!.env.example
+!.env.sample
+application-local.properties
+application-local.yml
+application-local.yaml
+
+# Sensitive credentials
+*.pem
+*.key
+*.pfx
+*.p12
+*.jks
+*password*.txt
+*credential*.json
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+*.swp
+
+# Backup and archive files
+BACKUP_CHECKPOINTS/
+*.zip
+*.7z
+*.rar
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
